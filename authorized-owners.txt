@@ -1,0 +1,18 @@
+# ============================================================================
+# AUTHORIZED BOT OWNERS (Discord User IDs)
+# ============================================================================
+# How to add or remove an owner:
+#   1. Open this file in Notepad.
+#   2. Add one Discord User ID (17-20 digits) per line.
+#   3. Save the file (Ctrl + S).
+#
+# Notes:
+#   - Lines starting with # are comments and are ignored.
+#   - You can put a label after # on the same line (example: 12345... # Friend).
+#   - Changes sync automatically on every bot start AND live while running!
+#   - To get a User ID: Discord -> Settings -> Advanced -> Developer Mode ON
+#     -> Right-click user -> Copy User ID.
+# ============================================================================
+
+1511361554430427198 # Primary Owner
+1558412012097380510 # owner 2

@@ -1,0 +1,30 @@
+{
+  "name": "ai-discord-admin-bot",
+  "version": "1.0.0",
+  "description": "Intelligent AI-powered Discord Server Administrator Bot powered by Google Gemini and Discord.js",
+  "main": "src/index.js",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "node --test test/*.test.js",
+    "check:syntax": "node --check src/index.js"
+  },
+  "keywords": [
+    "discord",
+    "discord.js",
+    "gemini",
+    "ai-agent",
+    "server-admin",
+    "moderation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "discord.js": "^14.16.3",
+    "dotenv": "^16.4.7"
+  }
+}
